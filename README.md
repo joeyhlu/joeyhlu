@@ -8,7 +8,6 @@
 <br />
 
 cs @ uwaterloo. swe intern @ telus, claude campus ambassador @ anthropic.<br />
-prev statscan, windscribe, waterloo aerial robotics. [resume](https://joeylu.ca/resume.pdf)
 
 #### currently building
 - podium - public speaking practice in vision pro (private for now)
