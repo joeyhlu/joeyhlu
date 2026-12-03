@@ -16,7 +16,7 @@ cs @ uwaterloo. swe intern @ telus, claude campus ambassador @ anthropic.<br />
 - pitch rush - arcade football on roblox
 
 #### stuff i've made
-- [muse spark kernel challenge](https://github.com/joeyhlu/okc-muse-kernels) - meta's gpu comp, wrapped up nov '26. 2.28x on the cuda kernel track, 2.24x faster than stock sglang on the serving track (8x h200)
+- [muse spark kernel challenge](https://github.com/joeyhlu/okc-muse-kernels) - meta's gpu comp, ~rank 100 2.28x on the cuda kernel track, 2.24x faster than stock sglang on the serving track (8x h200)
 - [pawtrace](https://github.com/joeyhlu/htn) - finds lost pets. won hack the north
 - [valuedex](https://valuedex.ca) - pokemon card prices, 1k+ users
 - [notion oracle](https://github.com/joeyhlu/notion-oracle) - use your claude/chatgpt sub inside notion
