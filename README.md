@@ -10,7 +10,7 @@
 cs @ uwaterloo. swe intern @ telus, claude campus ambassador @ anthropic.<br />
 
 #### currently building
-- podium - public speaking practice in vision pro (private for now)
+- podium - public speaking practice in vision pro vr (private for now)
 
 #### stuff i've made
 - [muse spark kernel challenge](https://github.com/joeyhlu/okc-muse-kernels) - meta's gpu comp, ~rank 100 2.28x on the cuda kernel track, 2.24x faster than stock sglang on the serving track (8x h200)
