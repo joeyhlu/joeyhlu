@@ -11,9 +11,6 @@ cs @ uwaterloo. swe intern @ telus, claude campus ambassador @ anthropic.<br />
 
 #### currently building
 - podium - public speaking practice in vision pro (private for now)
-- [cardiq](https://github.com/cursingparrot4/HT6-Payment-Optimization) - picks which credit card should pay each bill
-- [visualise it](https://github.com/joeyhlu/visualizeIT) - put your designs on real objects. won at qhacks '25
-- pitch rush - arcade football on roblox
 
 #### stuff i've made
 - [muse spark kernel challenge](https://github.com/joeyhlu/okc-muse-kernels) - meta's gpu comp, ~rank 100 2.28x on the cuda kernel track, 2.24x faster than stock sglang on the serving track (8x h200)
@@ -23,6 +20,10 @@ cs @ uwaterloo. swe intern @ telus, claude campus ambassador @ anthropic.<br />
 - [proteccapi](https://github.com/joeyhlu/uofthacks) - stops you from pushing api keys
 - [stubook](https://github.com/joeyhlu/stubook_master) - study planner, on the [app store](https://apps.apple.com/us/app/stubook/id6467346995)
 - [coursecraft](https://github.com/joeyhlu/coursecraft) - course scheduler
+- [cardiq](https://github.com/cursingparrot4/HT6-Payment-Optimization) - picks which credit card should pay each bill
+- [visualise it](https://github.com/joeyhlu/visualizeIT) - put your designs on real objects. won at qhacks '25
+- pitch rush - arcade football on roblox
+
 - kaggle bronze in a ~9.6k team sim comp
 
 also: [quantara](https://github.com/achitaan/Quantara), [cotaxai](https://github.com/joeyhlu/taxchatbot), [tracksite](https://github.com/joeyhlu/tracksite), [soundveil](https://github.com/joeyhlu/SoundVeil)
